@@ -1,0 +1,3 @@
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"tæl op","lang":"da-DK","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"en til","lang":"da-DK","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"nulstil tælleren","lang":"da-DK","intent_label":"reset_the_counter.intent"}

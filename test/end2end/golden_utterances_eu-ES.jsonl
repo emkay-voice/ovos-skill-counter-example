@@ -1,0 +1,3 @@
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"zenbatu","lang":"eu-ES","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"bat gehiago","lang":"eu-ES","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"hasi berriro","lang":"eu-ES","intent_label":"reset_the_counter.intent"}

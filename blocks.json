@@ -1,0 +1,164 @@
+{
+ "emkayBlocks": 1,
+ "title": "Counter",
+ "author": "emkay-voice",
+ "description": "Counts up each time you say it – a variable belongs to the skill, so it is there between sentences.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-counter-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_when_said",
+     "id": "nk.,rt}Z98QT](4L/b)U",
+     "x": 30,
+     "y": 30,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "PUe{^p[2U^`l}O1LQOJ}",
+        "data": "{\"da-DK\": \"tæl op\", \"en-US\": \"count up\", \"de-DE\": \"zähl hoch\", \"nl-NL\": \"tel op\", \"fr-FR\": \"compte\", \"es-ES\": \"cuenta\", \"it-IT\": \"conta\", \"pt-BR\": \"conte\", \"pt-PT\": \"conta\", \"ca-ES\": \"compta\", \"gl-ES\": \"conta\", \"eu-ES\": \"zenbatu\"}",
+        "fields": {
+         "TEXT": "hello"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_sentence",
+          "id": "8^$^]$ro985IML[pK)w+",
+          "data": "{\"da-DK\": \"en til\", \"en-US\": \"one more\", \"de-DE\": \"noch eins\", \"nl-NL\": \"nog een\", \"fr-FR\": \"encore un\", \"es-ES\": \"uno más\", \"it-IT\": \"ancora uno\", \"pt-BR\": \"mais um\", \"pt-PT\": \"mais um\", \"ca-ES\": \"un més\", \"gl-ES\": \"un máis\", \"eu-ES\": \"bat gehiago\"}",
+          "fields": {
+           "TEXT": "hello"
+          }
+         }
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "math_change",
+        "id": "XD#N~8I5!-X@_0tOvn3|",
+        "fields": {
+         "VAR": {
+          "id": "v_count"
+         }
+        },
+        "inputs": {
+         "DELTA": {
+          "shadow": {
+           "type": "math_number",
+           "id": "y(Ow29,Pu,!W(`-R%EZy",
+           "fields": {
+            "NUM": 1
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_say",
+          "id": "lDrDp~$sA^=2I2p9_${(",
+          "data": "{\"da-DK\": \"Nu er vi på {count}\", \"en-US\": \"Now we are at {count}\", \"de-DE\": \"Jetzt sind wir bei {count}\", \"nl-NL\": \"Nu zijn we bij {count}\", \"fr-FR\": \"Nous en sommes à {count}\", \"es-ES\": \"Ya vamos por {count}\", \"it-IT\": \"Ora siamo a {count}\", \"pt-BR\": \"Agora estamos em {count}\", \"pt-PT\": \"Agora vamos em {count}\", \"ca-ES\": \"Ara som a {count}\", \"gl-ES\": \"Agora imos en {count}\", \"eu-ES\": \"Orain: {count}\"}",
+          "fields": {
+           "TEXT": "Hello!"
+          },
+          "next": {
+           "block": {
+            "type": "emkay_show_text",
+            "id": "}F/QIRtL%FKWwLs}NHnn",
+            "inputs": {
+             "VALUE": {
+              "block": {
+               "type": "variables_get",
+               "id": "Zk4Ahe0Z3J{]?%xoN!bj",
+               "fields": {
+                "VAR": {
+                 "id": "v_count"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "emkay_when_said",
+     "id": "?lYiBWGV7QoX?CYR9MrO",
+     "x": 30,
+     "y": 260,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "%`~lz+xzUDhyG^I!Y-m?",
+        "data": "{\"da-DK\": \"nulstil tælleren\", \"en-US\": \"reset the counter\", \"de-DE\": \"fang von vorne an\", \"nl-NL\": \"begin opnieuw\", \"fr-FR\": \"recommence\", \"es-ES\": \"empieza de nuevo\", \"it-IT\": \"ricomincia\", \"pt-BR\": \"comece de novo\", \"pt-PT\": \"começa de novo\", \"ca-ES\": \"torna a començar\", \"gl-ES\": \"comeza de novo\", \"eu-ES\": \"hasi berriro\"}",
+        "fields": {
+         "TEXT": "hello"
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "variables_set",
+        "id": "ejdLgI4VuYfVR7ZjYTCo",
+        "fields": {
+         "VAR": {
+          "id": "v_count"
+         }
+        },
+        "inputs": {
+         "VALUE": {
+          "block": {
+           "type": "math_number",
+           "id": "o)Bjevtri^%*CN2vKdvi",
+           "fields": {
+            "NUM": 0
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_say",
+          "id": "xF@Y26rFW,e;[2rfEC4T",
+          "data": "{\"da-DK\": \"Så starter vi forfra\", \"en-US\": \"Back to zero\", \"de-DE\": \"Zurück auf null\", \"nl-NL\": \"Terug naar nul\", \"fr-FR\": \"Retour à zéro\", \"es-ES\": \"Volvemos a cero\", \"it-IT\": \"Si riparte da zero\", \"pt-BR\": \"De volta ao zero\", \"pt-PT\": \"De volta ao zero\", \"ca-ES\": \"Tornem a zero\", \"gl-ES\": \"Volvemos a cero\", \"eu-ES\": \"Zerora itzuli gara\"}",
+          "fields": {
+           "TEXT": "Hello!"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "variables": [
+   {
+    "name": "count",
+    "id": "v_count"
+   }
+  ]
+ }
+}

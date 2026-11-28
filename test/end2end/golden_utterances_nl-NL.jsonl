@@ -1,0 +1,3 @@
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"tel op","lang":"nl-NL","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"nog een","lang":"nl-NL","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"begin opnieuw","lang":"nl-NL","intent_label":"reset_the_counter.intent"}

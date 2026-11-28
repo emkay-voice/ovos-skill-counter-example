@@ -1,0 +1,3 @@
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"compta","lang":"ca-ES","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"un més","lang":"ca-ES","intent_label":"count_up.intent"}
+{"skill_id":"ovos-skill-counter-example.emkay-voice","utterance":"torna a començar","lang":"ca-ES","intent_label":"reset_the_counter.intent"}

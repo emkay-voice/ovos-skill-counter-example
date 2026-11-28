@@ -1,0 +1,8 @@
+{
+  "name": "Counter",
+  "description": "Counts up each time you say it – a variable belongs to the skill, so it is there between sentences.",
+  "examples": [
+    "tel op",
+    "begin opnieuw"
+  ]
+}

@@ -25,14 +25,12 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "ryhfd^?Ua(3:%e[R956y",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "qj3g(p0Uw8D-wU)yZL|}",
         "data": "{\"da-DK\": \"tæl op\", \"en-US\": \"count up\", \"de-DE\": \"zähl hoch\", \"nl-NL\": \"tel op\", \"fr-FR\": \"compte\", \"es-ES\": \"cuenta\", \"it-IT\": \"conta\", \"pt-BR\": \"conte\", \"pt-PT\": \"conta\", \"ca-ES\": \"compta\", \"gl-ES\": \"conta\", \"eu-ES\": \"zenbatu\"}",
         "fields": {
          "TEXT": "hello"
@@ -40,7 +38,6 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "_JdeNcbNV}zTK/b(*CZ/",
           "data": "{\"da-DK\": \"en til\", \"en-US\": \"one more\", \"de-DE\": \"noch eins\", \"nl-NL\": \"nog een\", \"fr-FR\": \"encore un\", \"es-ES\": \"uno más\", \"it-IT\": \"ancora uno\", \"pt-BR\": \"mais um\", \"pt-PT\": \"mais um\", \"ca-ES\": \"un més\", \"gl-ES\": \"un máis\", \"eu-ES\": \"bat gehiago\"}",
           "fields": {
            "TEXT": "hello"
@@ -52,7 +49,6 @@
       "DO": {
        "block": {
         "type": "math_change",
-        "id": "P/k^aUBZ!.q:QC1hdi9k",
         "fields": {
          "VAR": {
           "id": "v_count"
@@ -62,7 +58,6 @@
          "DELTA": {
           "shadow": {
            "type": "math_number",
-           "id": "g_j@sm/[GQP!HWvY|Ap?",
            "fields": {
             "NUM": 1
            }
@@ -72,7 +67,6 @@
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "wHxK0dtscfYw,/U)HWwG",
           "data": "{\"da-DK\": \"Nu er vi på {count}\", \"en-US\": \"Now we are at {count}\", \"de-DE\": \"Jetzt sind wir bei {count}\", \"nl-NL\": \"Nu zijn we bij {count}\", \"fr-FR\": \"Nous en sommes à {count}\", \"es-ES\": \"Ya vamos por {count}\", \"it-IT\": \"Ora siamo a {count}\", \"pt-BR\": \"Agora estamos em {count}\", \"pt-PT\": \"Agora vamos em {count}\", \"ca-ES\": \"Ara som a {count}\", \"gl-ES\": \"Agora imos en {count}\", \"eu-ES\": \"Orain: {count}\"}",
           "fields": {
            "TEXT": "Hello!"
@@ -80,12 +74,10 @@
           "next": {
            "block": {
             "type": "emkay_show_text",
-            "id": "+0N]Ofq5kK+bhO1VNjDR",
             "inputs": {
              "VALUE": {
               "block": {
                "type": "variables_get",
-               "id": "Zbrl!n:|1y/lr{-PVhJ0",
                "fields": {
                 "VAR": {
                  "id": "v_count"
@@ -104,14 +96,12 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "cq+q($R3`p/LewNJBpw.",
      "x": 30,
      "y": 260,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": ".eE.-3wzl]Kq())H4sPz",
         "data": "{\"da-DK\": \"nulstil tælleren\", \"en-US\": \"reset the counter\", \"de-DE\": \"fang von vorne an\", \"nl-NL\": \"begin opnieuw\", \"fr-FR\": \"recommence\", \"es-ES\": \"empieza de nuevo\", \"it-IT\": \"ricomincia\", \"pt-BR\": \"comece de novo\", \"pt-PT\": \"começa de novo\", \"ca-ES\": \"torna a començar\", \"gl-ES\": \"comeza de novo\", \"eu-ES\": \"hasi berriro\"}",
         "fields": {
          "TEXT": "hello"
@@ -121,7 +111,6 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": "6qhMFH*9k5BjHcBh`yoi",
         "fields": {
          "VAR": {
           "id": "v_count"
@@ -131,7 +120,6 @@
          "VALUE": {
           "block": {
            "type": "math_number",
-           "id": "~UUy,smofsd-}`5%{!%!",
            "fields": {
             "NUM": 0
            }
@@ -141,7 +129,6 @@
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "KKn|3?njBm4eT..0Zkr?",
           "data": "{\"da-DK\": \"Så starter vi forfra\", \"en-US\": \"Back to zero\", \"de-DE\": \"Zurück auf null\", \"nl-NL\": \"Terug naar nul\", \"fr-FR\": \"Retour à zéro\", \"es-ES\": \"Volvemos a cero\", \"it-IT\": \"Si riparte da zero\", \"pt-BR\": \"De volta ao zero\", \"pt-PT\": \"De volta ao zero\", \"ca-ES\": \"Tornem a zero\", \"gl-ES\": \"Volvemos a cero\", \"eu-ES\": \"Zerora itzuli gara\"}",
           "fields": {
            "TEXT": "Hello!"

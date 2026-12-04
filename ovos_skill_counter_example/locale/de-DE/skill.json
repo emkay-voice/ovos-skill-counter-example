@@ -4,5 +4,6 @@
   "examples": [
     "zähl hoch",
     "fang von vorne an"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-counter-example/main/icon.png"
 }

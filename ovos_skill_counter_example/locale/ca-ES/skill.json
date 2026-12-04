@@ -4,5 +4,6 @@
   "examples": [
     "compta",
     "torna a començar"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-counter-example/main/icon.png"
 }

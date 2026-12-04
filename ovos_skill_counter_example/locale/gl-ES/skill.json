@@ -4,5 +4,6 @@
   "examples": [
     "conta",
     "comeza de novo"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-counter-example/main/icon.png"
 }

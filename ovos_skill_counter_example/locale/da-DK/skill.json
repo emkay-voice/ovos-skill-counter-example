@@ -4,5 +4,6 @@
   "examples": [
     "tæl op",
     "nulstil tælleren"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-counter-example/main/icon.png"
 }
